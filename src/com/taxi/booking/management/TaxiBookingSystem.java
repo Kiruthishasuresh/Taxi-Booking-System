@@ -131,14 +131,8 @@ public class TaxiBookingSystem {
 		
 			for (Booking b : t.getBookings()) {
 			
-					System.out.printf("%-10d %-11d %-5c %-3c %-6d %-5d %-6d%n",
-					b.getBookingId(),
-					b.getCustomerId(),
-					b.getFrom(),
-					b.getTo(),
-					b.getPickTime(),
-					b.getDropTime(),
-					b.getAmount());
+					System.out.println(b.getBookingId() + " " +  b.getCustomerId() + " " + b.getFrom() + " " + b.getTo() + " " +b.getPickTime() + " " +
+						b.getDropTime() + " " +b.getAmount());
 			
 			}
 		}
